@@ -1,0 +1,31 @@
+{
+  "name": "senior-sa-assessment-technical-prep-marketplace",
+  "owner": {
+    "name": "Digital needs",
+    "email": "digitalneeds.tech@epam.com"
+  },
+  "plugins": [
+    {
+      "name": "senior-sa-assessment-technical-prep",
+      "source": {
+        "source": "github",
+        "repo": "digitalneedstech/senior-sa-assessment-technical-prep"
+      },
+      "description": "This plugin provides guidance on assessment for the Senior Solution Architect role. It offers information on technical areas.",
+      "version": "0.0.1",
+      "author": {
+        "name": "Digital needs"
+      },
+      "repository": "digitalneedstech/senior-sa-assessment-technical-prep",
+      "license": "Apache 2.0",
+      "keywords": [
+        "assessment",
+        "preparation",
+        "senior solution architect",
+        "guidance",
+        "resources"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

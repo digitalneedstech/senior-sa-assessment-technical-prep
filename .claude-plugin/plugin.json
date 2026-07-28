@@ -1,0 +1,8 @@
+{
+  "name": "senior-sa-assessment-technical-prep",
+  "description": "This plugin provides guidance on assessment for the Senior Solution Architect role. It offers information on technical areas.",
+  "version": "0.0.1",
+  "author": {
+    "name": "Digital needs"
+  }
+}
